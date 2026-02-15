@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Available Buses</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🚌 Available Buses</h1>
+</header>
+
+<section class="bus-search">
+    <input type="text" id="searchInput" placeholder="Search bus name...">
+    <button onclick="searchBus()">Search 🔍</button>
+</section>
+
+<section id="busResults">
+
+    <div class="bus-card">
+        <h3>Super Express</h3>
+        <p>Departure: 10:00 AM</p>
+        <p>Price: ₹500</p>
+        <a href="seats.html">
+    <button type="button">Book Now 💳</button>
+</a>
+
+        </a>
+    </div>
+
+    <div class="bus-card">
+        <h3>Comfort Travels</h3>
+        <p>Departure: 11:30 AM</p>
+        <p>Price: ₹700</p>
+        <a href="payment.html">
+            <button type="button">Book Now 💳</button>
+        </a>
+    </div>
+
+    <div class="bus-card">
+        <h3>Night Rider</h3>
+        <p>Departure: 08:00 PM</p>
+        <p>Price: ₹800</p>
+        <a href="payment.html">
+            <button type="button">Book Now 💳</button>
+        </a>
+    </div>
+
+</section>
+
+<script>
+function searchBus() {
+    let input = document.getElementById("searchInput").value.toLowerCase();
+    let buses = document.getElementsByClassName("bus-card");
+
+    for (let i = 0; i < buses.length; i++) {
+        let busName = buses[i].getElementsByTagName("h3")[0].innerText.toLowerCase();
+        
+        if (busName.includes(input)) {
+            buses[i].style.display = "block";
+        } else {
+            buses[i].style.display = "none";
+        }
+    }
+}
+</script>
+
+</body>
+</html>

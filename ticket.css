@@ -1,0 +1,6 @@
+<script>
+function goToTicket() {
+    window.location.href = "ticket.html";
+    return false;
+}
+</script>

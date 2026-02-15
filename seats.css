@@ -1,0 +1,28 @@
+.seat-container {
+    display: grid;
+    grid-template-columns: repeat(4, 60px);
+    gap: 15px;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.seat {
+    width: 60px;
+    height: 60px;
+    background: #004aad;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.seat:hover {
+    background: #002f6c;
+}
+
+.seat.selected {
+    background: #28a745;
+}
